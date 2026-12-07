@@ -1,0 +1,2627 @@
+{
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.12.10",
+    "cpu_count": 8,
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD"
+  },
+  "train_stats": {
+    "name": "train.csv",
+    "header": [
+      "Class Index",
+      "Title",
+      "Description"
+    ],
+    "total_rows": 120000,
+    "vocab_size_clean": 64108,
+    "total_clean_tokens": 3120097,
+    "overall": {
+      "raw_words": {
+        "min": 4,
+        "p5": 23,
+        "q1": 32,
+        "median": 37,
+        "q3": 43,
+        "p95": 53,
+        "max": 177,
+        "mean": 37.84,
+        "sd": 10.09
+      },
+      "clean_words": {
+        "min": 3,
+        "p5": 16,
+        "q1": 22,
+        "median": 26,
+        "q3": 30,
+        "p95": 37,
+        "max": 108,
+        "mean": 26.0,
+        "sd": 6.83
+      },
+      "chars": {
+        "min": 17,
+        "p5": 144,
+        "q1": 196,
+        "median": 232,
+        "q3": 266,
+        "p95": 343,
+        "max": 1012,
+        "mean": 236.46,
+        "sd": 66.53
+      },
+      "title_words": {
+        "min": 1,
+        "p5": 4,
+        "q1": 5,
+        "median": 7,
+        "q3": 8,
+        "p95": 10,
+        "max": 19,
+        "mean": 6.78,
+        "sd": 2.09
+      },
+      "desc_words": {
+        "min": 1,
+        "p5": 18,
+        "q1": 25,
+        "median": 30,
+        "q3": 36,
+        "p95": 45,
+        "max": 173,
+        "mean": 31.06,
+        "sd": 9.76
+      }
+    },
+    "per_class": {
+      "World": {
+        "label_id": 1,
+        "count": 30000,
+        "pct": 25.0,
+        "raw_words": {
+          "min": 9,
+          "p5": 23,
+          "q1": 33,
+          "median": 39,
+          "q3": 44,
+          "p95": 55,
+          "max": 145,
+          "mean": 38.88,
+          "sd": 10.32
+        },
+        "clean_words": {
+          "min": 8,
+          "p5": 16,
+          "q1": 22,
+          "median": 26,
+          "q3": 30,
+          "p95": 37,
+          "max": 91,
+          "mean": 26.51,
+          "sd": 6.91
+        },
+        "chars": {
+          "min": 64,
+          "p5": 140,
+          "q1": 204,
+          "median": 243,
+          "q3": 276,
+          "p95": 339,
+          "max": 865,
+          "mean": 242.61,
+          "sd": 63.65
+        },
+        "title_words": {
+          "min": 1,
+          "p5": 4,
+          "q1": 6,
+          "median": 7,
+          "q3": 8,
+          "p95": 11,
+          "max": 17,
+          "mean": 7.25,
+          "sd": 2.11
+        },
+        "desc_words": {
+          "min": 1,
+          "p5": 17,
+          "q1": 26,
+          "median": 31,
+          "q3": 36,
+          "p95": 46,
+          "max": 139,
+          "mean": 31.63,
+          "sd": 9.85
+        },
+        "class_vocab_size": 29545,
+        "top_keywords": [
+          [
+            "said",
+            7745
+          ],
+          [
+            "iraq",
+            5837
+          ],
+          [
+            "reuters",
+            5423
+          ],
+          [
+            "president",
+            4306
+          ],
+          [
+            "two",
+            3589
+          ],
+          [
+            "new",
+            3479
+          ],
+          [
+            "afp",
+            3388
+          ],
+          [
+            "minister",
+            3351
+          ],
+          [
+            "killed",
+            3179
+          ],
+          [
+            "people",
+            2873
+          ],
+          [
+            "over",
+            2852
+          ],
+          [
+            "government",
+            2670
+          ],
+          [
+            "bush",
+            2624
+          ],
+          [
+            "quot",
+            2578
+          ],
+          [
+            "iraqi",
+            2466
+          ]
+        ]
+      },
+      "Sports": {
+        "label_id": 2,
+        "count": 30000,
+        "pct": 25.0,
+        "raw_words": {
+          "min": 4,
+          "p5": 26,
+          "q1": 32,
+          "median": 37,
+          "q3": 42,
+          "p95": 52,
+          "max": 151,
+          "mean": 37.77,
+          "sd": 8.88
+        },
+        "clean_words": {
+          "min": 3,
+          "p5": 17,
+          "q1": 21,
+          "median": 25,
+          "q3": 28,
+          "p95": 35,
+          "max": 88,
+          "mean": 25.14,
+          "sd": 5.75
+        },
+        "chars": {
+          "min": 17,
+          "p5": 157,
+          "q1": 190,
+          "median": 220,
+          "q3": 251,
+          "p95": 306,
+          "max": 853,
+          "mean": 224.61,
+          "sd": 50.57
+        },
+        "title_words": {
+          "min": 1,
+          "p5": 3,
+          "q1": 5,
+          "median": 6,
+          "q3": 8,
+          "p95": 10,
+          "max": 17,
+          "mean": 6.43,
+          "sd": 2.21
+        },
+        "desc_words": {
+          "min": 1,
+          "p5": 20,
+          "q1": 26,
+          "median": 30,
+          "q3": 36,
+          "p95": 45,
+          "max": 149,
+          "mean": 31.34,
+          "sd": 8.58
+        },
+        "class_vocab_size": 30750,
+        "top_keywords": [
+          [
+            "game",
+            4281
+          ],
+          [
+            "first",
+            4246
+          ],
+          [
+            "new",
+            4160
+          ],
+          [
+            "over",
+            4159
+          ],
+          [
+            "season",
+            3647
+          ],
+          [
+            "team",
+            3492
+          ],
+          [
+            "win",
+            3491
+          ],
+          [
+            "two",
+            3347
+          ],
+          [
+            "one",
+            3226
+          ],
+          [
+            "night",
+            3087
+          ],
+          [
+            "world",
+            3014
+          ],
+          [
+            "last",
+            2866
+          ],
+          [
+            "cup",
+            2762
+          ],
+          [
+            "league",
+            2761
+          ],
+          [
+            "against",
+            2687
+          ]
+        ]
+      },
+      "Business": {
+        "label_id": 3,
+        "count": 30000,
+        "pct": 25.0,
+        "raw_words": {
+          "min": 8,
+          "p5": 25,
+          "q1": 32,
+          "median": 37,
+          "q3": 42,
+          "p95": 50,
+          "max": 134,
+          "mean": 37.54,
+          "sd": 8.12
+        },
+        "clean_words": {
+          "min": 8,
+          "p5": 18,
+          "q1": 23,
+          "median": 26,
+          "q3": 30,
+          "p95": 36,
+          "max": 108,
+          "mean": 26.43,
+          "sd": 5.93
+        },
+        "chars": {
+          "min": 100,
+          "p5": 159,
+          "q1": 204,
+          "median": 236,
+          "q3": 267,
+          "p95": 363,
+          "max": 1006,
+          "mean": 241.41,
+          "sd": 64.26
+        },
+        "title_words": {
+          "min": 1,
+          "p5": 4,
+          "q1": 5,
+          "median": 7,
+          "q3": 8,
+          "p95": 10,
+          "max": 19,
+          "mean": 6.8,
+          "sd": 2.01
+        },
+        "desc_words": {
+          "min": 4,
+          "p5": 19,
+          "q1": 26,
+          "median": 31,
+          "q3": 35,
+          "p95": 42,
+          "max": 131,
+          "mean": 30.74,
+          "sd": 7.78
+        },
+        "class_vocab_size": 27732,
+        "top_keywords": [
+          [
+            "said",
+            7311
+          ],
+          [
+            "reuters",
+            6903
+          ],
+          [
+            "new",
+            6632
+          ],
+          [
+            "oil",
+            6386
+          ],
+          [
+            "stocks",
+            4518
+          ],
+          [
+            "inc",
+            4425
+          ],
+          [
+            "company",
+            4320
+          ],
+          [
+            "prices",
+            4226
+          ],
+          [
+            "percent",
+            3453
+          ],
+          [
+            "york",
+            3393
+          ],
+          [
+            "year",
+            3334
+          ],
+          [
+            "corp",
+            3119
+          ],
+          [
+            "profit",
+            2904
+          ],
+          [
+            "million",
+            2895
+          ],
+          [
+            "quarter",
+            2795
+          ]
+        ]
+      },
+      "Sci/Tech": {
+        "label_id": 4,
+        "count": 30000,
+        "pct": 25.0,
+        "raw_words": {
+          "min": 8,
+          "p5": 20,
+          "q1": 30,
+          "median": 36,
+          "q3": 42,
+          "p95": 56,
+          "max": 177,
+          "mean": 37.19,
+          "sd": 12.42
+        },
+        "clean_words": {
+          "min": 8,
+          "p5": 15,
+          "q1": 21,
+          "median": 25,
+          "q3": 29,
+          "p95": 39,
+          "max": 106,
+          "mean": 25.92,
+          "sd": 8.32
+        },
+        "chars": {
+          "min": 100,
+          "p5": 131,
+          "q1": 190,
+          "median": 230,
+          "q3": 268,
+          "p95": 367,
+          "max": 1012,
+          "mean": 237.21,
+          "sd": 82.24
+        },
+        "title_words": {
+          "min": 1,
+          "p5": 4,
+          "q1": 5,
+          "median": 7,
+          "q3": 8,
+          "p95": 10,
+          "max": 18,
+          "mean": 6.66,
+          "sd": 1.92
+        },
+        "desc_words": {
+          "min": 3,
+          "p5": 15,
+          "q1": 24,
+          "median": 29,
+          "q3": 36,
+          "p95": 49,
+          "max": 173,
+          "mean": 30.53,
+          "sd": 12.21
+        },
+        "class_vocab_size": 32860,
+        "top_keywords": [
+          [
+            "new",
+            7154
+          ],
+          [
+            "microsoft",
+            5145
+          ],
+          [
+            "said",
+            3705
+          ],
+          [
+            "software",
+            3673
+          ],
+          [
+            "internet",
+            3387
+          ],
+          [
+            "reuters",
+            3276
+          ],
+          [
+            "company",
+            2924
+          ],
+          [
+            "more",
+            2849
+          ],
+          [
+            "space",
+            2646
+          ],
+          [
+            "quot",
+            2635
+          ],
+          [
+            "inc",
+            2347
+          ],
+          [
+            "search",
+            2327
+          ],
+          [
+            "first",
+            2264
+          ],
+          [
+            "computer",
+            2250
+          ],
+          [
+            "service",
+            2225
+          ]
+        ]
+      }
+    },
+    "samples": {
+      "World": [
+        {
+          "row_idx": 492,
+          "label_id": 1,
+          "label": "World",
+          "title": "Venezuelans Vote Early in Referendum on Chavez Rule (Reuters)",
+          "description": "Reuters - Venezuelans turned out early\\and in large numbers on Sunday to vote in a historic referendum\\that will either remove left-wing President Hugo Chavez from\\office or give him a new mandate to govern for the next two\\years."
+        },
+        {
+          "row_idx": 493,
+          "label_id": 1,
+          "label": "World",
+          "title": "S.Koreans Clash with Police on Iraq Troop Dispatch (Reuters)",
+          "description": "Reuters - South Korean police used water cannon in\\central Seoul Sunday to disperse at least 7,000 protesters\\urging the government to reverse a controversial decision to\\send more troops to Iraq."
+        }
+      ],
+      "Sports": [
+        {
+          "row_idx": 448,
+          "label_id": 2,
+          "label": "Sports",
+          "title": "Phelps, Thorpe Advance in 200 Freestyle (AP)",
+          "description": "AP - Michael Phelps took care of qualifying for the Olympic 200-meter freestyle semifinals Sunday, and then found out he had been added to the American team for the evening's 400 freestyle relay final. Phelps' rivals Ian Thorpe and Pieter van den Hoogenband and teammate Klete Keller were faster than the teenager in the 200 free preliminaries."
+        },
+        {
+          "row_idx": 449,
+          "label_id": 2,
+          "label": "Sports",
+          "title": "Reds Knock Padres Out of Wild-Card Lead (AP)",
+          "description": "AP - Wily Mo Pena homered twice and drove in four runs, helping the Cincinnati Reds beat the San Diego Padres 11-5 on Saturday night. San Diego was knocked out of a share of the NL wild-card lead with the loss and Chicago's victory over Los Angeles earlier in the day."
+        }
+      ],
+      "Business": [
+        {
+          "row_idx": 0,
+          "label_id": 3,
+          "label": "Business",
+          "title": "Wall St. Bears Claw Back Into the Black (Reuters)",
+          "description": "Reuters - Short-sellers, Wall Street's dwindling\\band of ultra-cynics, are seeing green again."
+        },
+        {
+          "row_idx": 1,
+          "label_id": 3,
+          "label": "Business",
+          "title": "Carlyle Looks Toward Commercial Aerospace (Reuters)",
+          "description": "Reuters - Private investment firm Carlyle Group,\\which has a reputation for making well-timed and occasionally\\controversial plays in the defense industry, has quietly placed\\its bets on another part of the market."
+        }
+      ],
+      "Sci/Tech": [
+        {
+          "row_idx": 78,
+          "label_id": 4,
+          "label": "Sci/Tech",
+          "title": "'Madden,' 'ESPN' Football Score in Different Ways (Reuters)",
+          "description": "Reuters - Was absenteeism a little high\\on Tuesday among the guys at the office? EA Sports would like\\to think it was because \"Madden NFL 2005\" came out that day,\\and some fans of the football simulation are rabid enough to\\take a sick day to play it."
+        },
+        {
+          "row_idx": 79,
+          "label_id": 4,
+          "label": "Sci/Tech",
+          "title": "Group to Propose New High-Speed Wireless Format (Reuters)",
+          "description": "Reuters - A group of technology companies\\including Texas Instruments Inc. (TXN.N), STMicroelectronics\\(STM.PA) and Broadcom Corp. (BRCM.O), on Thursday said they\\will propose a new wireless networking standard up to 10 times\\the speed of the current generation."
+        }
+      ]
+    },
+    "dropped_2char_counts": {
+      "us": 13185,
+      "uk": 1573,
+      "un": 2007,
+      "ai": 22,
+      "ip": 227,
+      "pc": 1503,
+      "hp": 624,
+      "tv": 1117,
+      "eu": 1601,
+      "gm": 341,
+      "ge": 125,
+      "5g": 1,
+      "ev": 7
+    }
+  },
+  "test_stats": {
+    "name": "test.csv",
+    "header": [
+      "Class Index",
+      "Title",
+      "Description"
+    ],
+    "total_rows": 7600,
+    "vocab_size_clean": 21377,
+    "total_clean_tokens": 196823,
+    "overall": {
+      "raw_words": {
+        "min": 11,
+        "p5": 23,
+        "q1": 32,
+        "median": 37,
+        "q3": 43,
+        "p95": 52,
+        "max": 137,
+        "mean": 37.72,
+        "sd": 10.13
+      },
+      "clean_words": {
+        "min": 8,
+        "p5": 16,
+        "q1": 22,
+        "median": 26,
+        "q3": 29,
+        "p95": 36,
+        "max": 92,
+        "mean": 25.9,
+        "sd": 6.76
+      },
+      "chars": {
+        "min": 100,
+        "p5": 142,
+        "q1": 197,
+        "median": 231,
+        "q3": 266,
+        "p95": 336,
+        "max": 892,
+        "mean": 235.29,
+        "sd": 65.3
+      },
+      "title_words": {
+        "min": 1,
+        "p5": 4,
+        "q1": 5,
+        "median": 7,
+        "q3": 8,
+        "p95": 11,
+        "max": 17,
+        "mean": 6.76,
+        "sd": 2.11
+      },
+      "desc_words": {
+        "min": 4,
+        "p5": 17,
+        "q1": 25,
+        "median": 30,
+        "q3": 36,
+        "p95": 45,
+        "max": 129,
+        "mean": 30.96,
+        "sd": 9.8
+      }
+    },
+    "per_class": {
+      "World": {
+        "label_id": 1,
+        "count": 1900,
+        "pct": 25.0,
+        "raw_words": {
+          "min": 15,
+          "p5": 22,
+          "q1": 32,
+          "median": 39,
+          "q3": 44,
+          "p95": 53,
+          "max": 106,
+          "mean": 38.55,
+          "sd": 10.1
+        },
+        "clean_words": {
+          "min": 10,
+          "p5": 16,
+          "q1": 22,
+          "median": 26,
+          "q3": 30,
+          "p95": 36,
+          "max": 70,
+          "mean": 26.29,
+          "sd": 6.78
+        },
+        "chars": {
+          "min": 101,
+          "p5": 135,
+          "q1": 203,
+          "median": 241,
+          "q3": 274,
+          "p95": 330,
+          "max": 611,
+          "mean": 240.39,
+          "sd": 62.47
+        },
+        "title_words": {
+          "min": 2,
+          "p5": 4,
+          "q1": 6,
+          "median": 7,
+          "q3": 8,
+          "p95": 11,
+          "max": 15,
+          "mean": 7.21,
+          "sd": 2.12
+        },
+        "desc_words": {
+          "min": 10,
+          "p5": 17,
+          "q1": 25,
+          "median": 31,
+          "q3": 36,
+          "p95": 45,
+          "max": 100,
+          "mean": 31.34,
+          "sd": 9.57
+        },
+        "class_vocab_size": 8883,
+        "top_keywords": [
+          [
+            "said",
+            482
+          ],
+          [
+            "iraq",
+            356
+          ],
+          [
+            "reuters",
+            342
+          ],
+          [
+            "afp",
+            276
+          ],
+          [
+            "president",
+            265
+          ],
+          [
+            "new",
+            225
+          ],
+          [
+            "two",
+            209
+          ],
+          [
+            "minister",
+            194
+          ],
+          [
+            "killed",
+            193
+          ],
+          [
+            "people",
+            188
+          ],
+          [
+            "over",
+            187
+          ],
+          [
+            "bush",
+            176
+          ],
+          [
+            "baghdad",
+            157
+          ],
+          [
+            "government",
+            155
+          ],
+          [
+            "monday",
+            150
+          ]
+        ]
+      },
+      "Sports": {
+        "label_id": 2,
+        "count": 1900,
+        "pct": 25.0,
+        "raw_words": {
+          "min": 17,
+          "p5": 26,
+          "q1": 32,
+          "median": 37,
+          "q3": 42,
+          "p95": 52,
+          "max": 90,
+          "mean": 37.57,
+          "sd": 8.72
+        },
+        "clean_words": {
+          "min": 8,
+          "p5": 17,
+          "q1": 21,
+          "median": 25,
+          "q3": 28,
+          "p95": 34,
+          "max": 56,
+          "mean": 25.01,
+          "sd": 5.6
+        },
+        "chars": {
+          "min": 103,
+          "p5": 157,
+          "q1": 190,
+          "median": 219,
+          "q3": 248,
+          "p95": 301,
+          "max": 486,
+          "mean": 223.39,
+          "sd": 49.06
+        },
+        "title_words": {
+          "min": 1,
+          "p5": 3,
+          "q1": 5,
+          "median": 6,
+          "q3": 8,
+          "p95": 10,
+          "max": 14,
+          "mean": 6.42,
+          "sd": 2.24
+        },
+        "desc_words": {
+          "min": 12,
+          "p5": 21,
+          "q1": 25,
+          "median": 30,
+          "q3": 35,
+          "p95": 45,
+          "max": 80,
+          "mean": 31.15,
+          "sd": 8.37
+        },
+        "class_vocab_size": 9221,
+        "top_keywords": [
+          [
+            "first",
+            291
+          ],
+          [
+            "game",
+            257
+          ],
+          [
+            "season",
+            250
+          ],
+          [
+            "new",
+            247
+          ],
+          [
+            "win",
+            241
+          ],
+          [
+            "over",
+            240
+          ],
+          [
+            "one",
+            236
+          ],
+          [
+            "two",
+            231
+          ],
+          [
+            "team",
+            221
+          ],
+          [
+            "world",
+            196
+          ],
+          [
+            "against",
+            195
+          ],
+          [
+            "last",
+            193
+          ],
+          [
+            "league",
+            182
+          ],
+          [
+            "night",
+            175
+          ],
+          [
+            "year",
+            170
+          ]
+        ]
+      },
+      "Business": {
+        "label_id": 3,
+        "count": 1900,
+        "pct": 25.0,
+        "raw_words": {
+          "min": 14,
+          "p5": 26,
+          "q1": 33,
+          "median": 37,
+          "q3": 42,
+          "p95": 50,
+          "max": 126,
+          "mean": 37.63,
+          "sd": 8.06
+        },
+        "clean_words": {
+          "min": 10,
+          "p5": 18,
+          "q1": 23,
+          "median": 26,
+          "q3": 30,
+          "p95": 36,
+          "max": 92,
+          "mean": 26.33,
+          "sd": 5.81
+        },
+        "chars": {
+          "min": 100,
+          "p5": 161,
+          "q1": 204,
+          "median": 235,
+          "q3": 267,
+          "p95": 344,
+          "max": 814,
+          "mean": 240.15,
+          "sd": 60.72
+        },
+        "title_words": {
+          "min": 2,
+          "p5": 4,
+          "q1": 5,
+          "median": 7,
+          "q3": 8,
+          "p95": 10,
+          "max": 15,
+          "mean": 6.77,
+          "sd": 2.03
+        },
+        "desc_words": {
+          "min": 10,
+          "p5": 20,
+          "q1": 26,
+          "median": 31,
+          "q3": 35,
+          "p95": 43,
+          "max": 124,
+          "mean": 30.85,
+          "sd": 7.67
+        },
+        "class_vocab_size": 8296,
+        "top_keywords": [
+          [
+            "said",
+            470
+          ],
+          [
+            "new",
+            424
+          ],
+          [
+            "reuters",
+            391
+          ],
+          [
+            "oil",
+            359
+          ],
+          [
+            "inc",
+            288
+          ],
+          [
+            "company",
+            261
+          ],
+          [
+            "stocks",
+            258
+          ],
+          [
+            "prices",
+            243
+          ],
+          [
+            "year",
+            218
+          ],
+          [
+            "percent",
+            212
+          ],
+          [
+            "york",
+            207
+          ],
+          [
+            "million",
+            186
+          ],
+          [
+            "monday",
+            173
+          ],
+          [
+            "profit",
+            173
+          ],
+          [
+            "tuesday",
+            172
+          ]
+        ]
+      },
+      "Sci/Tech": {
+        "label_id": 4,
+        "count": 1900,
+        "pct": 25.0,
+        "raw_words": {
+          "min": 11,
+          "p5": 20,
+          "q1": 30,
+          "median": 36,
+          "q3": 42,
+          "p95": 56,
+          "max": 137,
+          "mean": 37.14,
+          "sd": 12.9
+        },
+        "clean_words": {
+          "min": 9,
+          "p5": 15,
+          "q1": 21,
+          "median": 25,
+          "q3": 30,
+          "p95": 39,
+          "max": 88,
+          "mean": 25.96,
+          "sd": 8.38
+        },
+        "chars": {
+          "min": 100,
+          "p5": 131,
+          "q1": 190,
+          "median": 230,
+          "q3": 268,
+          "p95": 370,
+          "max": 892,
+          "mean": 237.23,
+          "sd": 82.84
+        },
+        "title_words": {
+          "min": 1,
+          "p5": 4,
+          "q1": 5,
+          "median": 7,
+          "q3": 8,
+          "p95": 10,
+          "max": 17,
+          "mean": 6.63,
+          "sd": 1.95
+        },
+        "desc_words": {
+          "min": 4,
+          "p5": 14,
+          "q1": 23,
+          "median": 29,
+          "q3": 35,
+          "p95": 50,
+          "max": 129,
+          "mean": 30.51,
+          "sd": 12.79
+        },
+        "class_vocab_size": 9608,
+        "top_keywords": [
+          [
+            "new",
+            453
+          ],
+          [
+            "microsoft",
+            365
+          ],
+          [
+            "said",
+            257
+          ],
+          [
+            "software",
+            218
+          ],
+          [
+            "internet",
+            212
+          ],
+          [
+            "company",
+            202
+          ],
+          [
+            "quot",
+            194
+          ],
+          [
+            "reuters",
+            193
+          ],
+          [
+            "more",
+            175
+          ],
+          [
+            "com",
+            157
+          ],
+          [
+            "first",
+            157
+          ],
+          [
+            "space",
+            156
+          ],
+          [
+            "inc",
+            155
+          ],
+          [
+            "search",
+            148
+          ],
+          [
+            "security",
+            145
+          ]
+        ]
+      }
+    },
+    "samples": {
+      "World": [
+        {
+          "row_idx": 32,
+          "label_id": 1,
+          "label": "World",
+          "title": "Sister of man who died in Vancouver police custody slams chief (Canadian Press)",
+          "description": "Canadian Press - VANCOUVER (CP) - The sister of a man who died after a violent confrontation with police has demanded the city's chief constable resign for defending the officer involved."
+        },
+        {
+          "row_idx": 33,
+          "label_id": 1,
+          "label": "World",
+          "title": "Man Sought  #36;50M From McGreevey, Aides Say (AP)",
+          "description": "AP - The man who claims Gov. James E. McGreevey sexually harassed him was pushing for a cash settlement of up to  #36;50 million before the governor decided to announce that he was gay and had an extramarital affair, sources told The Associated Press."
+        }
+      ],
+      "Sports": [
+        {
+          "row_idx": 26,
+          "label_id": 2,
+          "label": "Sports",
+          "title": "Giddy Phelps Touches Gold for First Time",
+          "description": "Michael Phelps won the gold medal in the 400 individual medley and set a world record in a time of 4 minutes 8.26 seconds."
+        },
+        {
+          "row_idx": 27,
+          "label_id": 2,
+          "label": "Sports",
+          "title": "Tougher rules won't soften Law's game",
+          "description": "FOXBOROUGH -- Looking at his ridiculously developed upper body, with huge biceps and hardly an ounce of fat, it's easy to see why Ty Law, arguably the best cornerback in football, chooses physical play over finesse. That's not to imply that he's lacking a finesse component, because he can shut down his side of the field much as Deion Sanders ..."
+        }
+      ],
+      "Business": [
+        {
+          "row_idx": 0,
+          "label_id": 3,
+          "label": "Business",
+          "title": "Fears for T N pension after talks",
+          "description": "Unions representing workers at Turner   Newall say they are 'disappointed' after talks with stricken parent firm Federal Mogul."
+        },
+        {
+          "row_idx": 41,
+          "label_id": 3,
+          "label": "Business",
+          "title": "Retailers Vie for Back-To-School Buyers (Reuters)",
+          "description": "Reuters - Apparel retailers are hoping their\\back-to-school fashions will make the grade among\\style-conscious teens and young adults this fall, but it could\\be a tough sell, with students and parents keeping a tighter\\hold on their wallets."
+        }
+      ],
+      "Sci/Tech": [
+        {
+          "row_idx": 1,
+          "label_id": 4,
+          "label": "Sci/Tech",
+          "title": "The Race is On: Second Private Team Sets Launch Date for Human Spaceflight (SPACE.com)",
+          "description": "SPACE.com - TORONTO, Canada -- A second\\team of rocketeers competing for the  #36;10 million Ansari X Prize, a contest for\\privately funded suborbital space flight, has officially announced the first\\launch date for its manned rocket."
+        },
+        {
+          "row_idx": 2,
+          "label_id": 4,
+          "label": "Sci/Tech",
+          "title": "Ky. Company Wins Grant to Study Peptides (AP)",
+          "description": "AP - A company founded by a chemistry researcher at the University of Louisville won a grant to develop a method of producing better peptides, which are short chains of amino acids, the building blocks of proteins."
+        }
+      ]
+    },
+    "dropped_2char_counts": {
+      "us": 848,
+      "uk": 103,
+      "un": 137,
+      "ai": 2,
+      "ip": 15,
+      "pc": 90,
+      "hp": 49,
+      "tv": 77,
+      "eu": 114,
+      "gm": 27,
+      "ge": 6
+    }
+  },
+  "equivalence_check_100": {
+    "checked": 100,
+    "exact_matches": 100,
+    "max_score_diff": 0.0,
+    "orig_time_s": 7.779,
+    "fast_time_s": 2.713,
+    "speedup_x": 2.87
+  },
+  "timings": {
+    "load_train_s": 9.31,
+    "load_test_s": 0.59,
+    "nb_train_s": 4.8,
+    "orig_bm25_index_s": 5.57,
+    "fast_bm25_index_s": 8.47,
+    "bm25_retrieve_top10_7600_s": 170.0,
+    "bm25_retrieve_latency_ms": 22.37
+  },
+  "nb_eval_7600": {
+    "total": 7600,
+    "correct": 6858,
+    "errors": 742,
+    "accuracy": 0.902368,
+    "accuracy_pct": 90.24,
+    "macro_precision": 0.902,
+    "macro_recall": 0.9024,
+    "macro_f1": 0.9021,
+    "per_class": {
+      "World": {
+        "precision": 0.9134,
+        "recall": 0.8942,
+        "f1": 0.9037,
+        "support": 1900,
+        "tp": 1699,
+        "fp": 161,
+        "fn": 201
+      },
+      "Sports": {
+        "precision": 0.9524,
+        "recall": 0.9795,
+        "f1": 0.9657,
+        "support": 1900,
+        "tp": 1861,
+        "fp": 93,
+        "fn": 39
+      },
+      "Business": {
+        "precision": 0.8707,
+        "recall": 0.8474,
+        "f1": 0.8589,
+        "support": 1900,
+        "tp": 1610,
+        "fp": 239,
+        "fn": 290
+      },
+      "Sci/Tech": {
+        "precision": 0.8715,
+        "recall": 0.8884,
+        "f1": 0.8799,
+        "support": 1900,
+        "tp": 1688,
+        "fp": 249,
+        "fn": 212
+      }
+    },
+    "confusion_matrix": [
+      [
+        1699,
+        60,
+        99,
+        42
+      ],
+      [
+        22,
+        1861,
+        7,
+        10
+      ],
+      [
+        75,
+        18,
+        1610,
+        197
+      ],
+      [
+        64,
+        15,
+        133,
+        1688
+      ]
+    ],
+    "train_time_s": 4.8,
+    "eval_time_s": 0.79,
+    "latency_ms": 0.1044
+  },
+  "pure_bm25_k5_7600": {
+    "total": 7600,
+    "correct": 6908,
+    "errors": 692,
+    "accuracy": 0.908947,
+    "accuracy_pct": 90.89,
+    "macro_precision": 0.9087,
+    "macro_recall": 0.9089,
+    "macro_f1": 0.9088,
+    "per_class": {
+      "World": {
+        "precision": 0.9204,
+        "recall": 0.9011,
+        "f1": 0.9106,
+        "support": 1900,
+        "tp": 1712,
+        "fp": 148,
+        "fn": 188
+      },
+      "Sports": {
+        "precision": 0.9527,
+        "recall": 0.9747,
+        "f1": 0.9636,
+        "support": 1900,
+        "tp": 1852,
+        "fp": 92,
+        "fn": 48
+      },
+      "Business": {
+        "precision": 0.8783,
+        "recall": 0.87,
+        "f1": 0.8741,
+        "support": 1900,
+        "tp": 1653,
+        "fp": 229,
+        "fn": 247
+      },
+      "Sci/Tech": {
+        "precision": 0.8835,
+        "recall": 0.89,
+        "f1": 0.8867,
+        "support": 1900,
+        "tp": 1691,
+        "fp": 223,
+        "fn": 209
+      }
+    },
+    "confusion_matrix": [
+      [
+        1712,
+        57,
+        85,
+        46
+      ],
+      [
+        25,
+        1852,
+        11,
+        12
+      ],
+      [
+        64,
+        18,
+        1653,
+        165
+      ],
+      [
+        59,
+        17,
+        133,
+        1691
+      ]
+    ],
+    "classify_time_s": 0.0551,
+    "latency_ms": 22.38
+  },
+  "rag_engine_k5_7600": {
+    "total": 7600,
+    "correct": 6930,
+    "errors": 670,
+    "accuracy": 0.911842,
+    "accuracy_pct": 91.18,
+    "macro_precision": 0.9117,
+    "macro_recall": 0.9118,
+    "macro_f1": 0.9117,
+    "per_class": {
+      "World": {
+        "precision": 0.9239,
+        "recall": 0.9016,
+        "f1": 0.9126,
+        "support": 1900,
+        "tp": 1713,
+        "fp": 141,
+        "fn": 187
+      },
+      "Sports": {
+        "precision": 0.9542,
+        "recall": 0.9768,
+        "f1": 0.9654,
+        "support": 1900,
+        "tp": 1856,
+        "fp": 89,
+        "fn": 44
+      },
+      "Business": {
+        "precision": 0.8794,
+        "recall": 0.8789,
+        "f1": 0.8792,
+        "support": 1900,
+        "tp": 1670,
+        "fp": 229,
+        "fn": 230
+      },
+      "Sci/Tech": {
+        "precision": 0.8891,
+        "recall": 0.89,
+        "f1": 0.8895,
+        "support": 1900,
+        "tp": 1691,
+        "fp": 211,
+        "fn": 209
+      }
+    },
+    "confusion_matrix": [
+      [
+        1713,
+        57,
+        84,
+        46
+      ],
+      [
+        21,
+        1856,
+        12,
+        11
+      ],
+      [
+        60,
+        16,
+        1670,
+        154
+      ],
+      [
+        60,
+        16,
+        133,
+        1691
+      ]
+    ],
+    "classify_time_s": 0.2025,
+    "latency_ms": 22.4
+  },
+  "ablation_7600": {
+    "1": {
+      "k": 1,
+      "pure_bm25": {
+        "total": 7600,
+        "correct": 6769,
+        "errors": 831,
+        "accuracy": 0.890658,
+        "accuracy_pct": 89.07,
+        "macro_precision": 0.8905,
+        "macro_recall": 0.8907,
+        "macro_f1": 0.8905,
+        "per_class": {
+          "World": {
+            "precision": 0.8811,
+            "recall": 0.8932,
+            "f1": 0.8871,
+            "support": 1900,
+            "tp": 1697,
+            "fp": 229,
+            "fn": 203
+          },
+          "Sports": {
+            "precision": 0.9555,
+            "recall": 0.9595,
+            "f1": 0.9575,
+            "support": 1900,
+            "tp": 1823,
+            "fp": 85,
+            "fn": 77
+          },
+          "Business": {
+            "precision": 0.8549,
+            "recall": 0.8432,
+            "f1": 0.849,
+            "support": 1900,
+            "tp": 1602,
+            "fp": 272,
+            "fn": 298
+          },
+          "Sci/Tech": {
+            "precision": 0.8705,
+            "recall": 0.8668,
+            "f1": 0.8687,
+            "support": 1900,
+            "tp": 1647,
+            "fp": 245,
+            "fn": 253
+          }
+        },
+        "confusion_matrix": [
+          [
+            1697,
+            52,
+            98,
+            53
+          ],
+          [
+            53,
+            1823,
+            13,
+            11
+          ],
+          [
+            102,
+            15,
+            1602,
+            181
+          ],
+          [
+            74,
+            18,
+            161,
+            1647
+          ]
+        ]
+      },
+      "rag_engine": {
+        "total": 7600,
+        "correct": 6772,
+        "errors": 828,
+        "accuracy": 0.891053,
+        "accuracy_pct": 89.11,
+        "macro_precision": 0.8909,
+        "macro_recall": 0.8911,
+        "macro_f1": 0.891,
+        "per_class": {
+          "World": {
+            "precision": 0.882,
+            "recall": 0.8932,
+            "f1": 0.8876,
+            "support": 1900,
+            "tp": 1697,
+            "fp": 227,
+            "fn": 203
+          },
+          "Sports": {
+            "precision": 0.956,
+            "recall": 0.9595,
+            "f1": 0.9577,
+            "support": 1900,
+            "tp": 1823,
+            "fp": 84,
+            "fn": 77
+          },
+          "Business": {
+            "precision": 0.853,
+            "recall": 0.8458,
+            "f1": 0.8494,
+            "support": 1900,
+            "tp": 1607,
+            "fp": 277,
+            "fn": 293
+          },
+          "Sci/Tech": {
+            "precision": 0.8727,
+            "recall": 0.8658,
+            "f1": 0.8692,
+            "support": 1900,
+            "tp": 1645,
+            "fp": 240,
+            "fn": 255
+          }
+        },
+        "confusion_matrix": [
+          [
+            1697,
+            52,
+            100,
+            51
+          ],
+          [
+            52,
+            1823,
+            14,
+            11
+          ],
+          [
+            101,
+            14,
+            1607,
+            178
+          ],
+          [
+            74,
+            18,
+            163,
+            1645
+          ]
+        ]
+      },
+      "prompt_avg_words": 204.2,
+      "prompt_avg_chars": 1123.6,
+      "prompt_est_tokens": 281
+    },
+    "3": {
+      "k": 3,
+      "pure_bm25": {
+        "total": 7600,
+        "correct": 6882,
+        "errors": 718,
+        "accuracy": 0.905526,
+        "accuracy_pct": 90.55,
+        "macro_precision": 0.9053,
+        "macro_recall": 0.9055,
+        "macro_f1": 0.9054,
+        "per_class": {
+          "World": {
+            "precision": 0.9117,
+            "recall": 0.9016,
+            "f1": 0.9066,
+            "support": 1900,
+            "tp": 1713,
+            "fp": 166,
+            "fn": 187
+          },
+          "Sports": {
+            "precision": 0.9545,
+            "recall": 0.9711,
+            "f1": 0.9627,
+            "support": 1900,
+            "tp": 1845,
+            "fp": 88,
+            "fn": 55
+          },
+          "Business": {
+            "precision": 0.8746,
+            "recall": 0.8663,
+            "f1": 0.8704,
+            "support": 1900,
+            "tp": 1646,
+            "fp": 236,
+            "fn": 254
+          },
+          "Sci/Tech": {
+            "precision": 0.8804,
+            "recall": 0.8832,
+            "f1": 0.8818,
+            "support": 1900,
+            "tp": 1678,
+            "fp": 228,
+            "fn": 222
+          }
+        },
+        "confusion_matrix": [
+          [
+            1713,
+            54,
+            84,
+            49
+          ],
+          [
+            35,
+            1845,
+            8,
+            12
+          ],
+          [
+            70,
+            17,
+            1646,
+            167
+          ],
+          [
+            61,
+            17,
+            144,
+            1678
+          ]
+        ]
+      },
+      "rag_engine": {
+        "total": 7600,
+        "correct": 6881,
+        "errors": 719,
+        "accuracy": 0.905395,
+        "accuracy_pct": 90.54,
+        "macro_precision": 0.9052,
+        "macro_recall": 0.9054,
+        "macro_f1": 0.9052,
+        "per_class": {
+          "World": {
+            "precision": 0.9132,
+            "recall": 0.8968,
+            "f1": 0.9049,
+            "support": 1900,
+            "tp": 1704,
+            "fp": 162,
+            "fn": 196
+          },
+          "Sports": {
+            "precision": 0.9536,
+            "recall": 0.9726,
+            "f1": 0.963,
+            "support": 1900,
+            "tp": 1848,
+            "fp": 90,
+            "fn": 52
+          },
+          "Business": {
+            "precision": 0.8709,
+            "recall": 0.87,
+            "f1": 0.8705,
+            "support": 1900,
+            "tp": 1653,
+            "fp": 245,
+            "fn": 247
+          },
+          "Sci/Tech": {
+            "precision": 0.883,
+            "recall": 0.8821,
+            "f1": 0.8826,
+            "support": 1900,
+            "tp": 1676,
+            "fp": 222,
+            "fn": 224
+          }
+        },
+        "confusion_matrix": [
+          [
+            1704,
+            57,
+            87,
+            52
+          ],
+          [
+            33,
+            1848,
+            9,
+            10
+          ],
+          [
+            71,
+            16,
+            1653,
+            160
+          ],
+          [
+            58,
+            17,
+            149,
+            1676
+          ]
+        ]
+      },
+      "prompt_avg_words": 315.6,
+      "prompt_avg_chars": 1781.2,
+      "prompt_est_tokens": 445
+    },
+    "5": {
+      "k": 5,
+      "pure_bm25": {
+        "total": 7600,
+        "correct": 6908,
+        "errors": 692,
+        "accuracy": 0.908947,
+        "accuracy_pct": 90.89,
+        "macro_precision": 0.9087,
+        "macro_recall": 0.9089,
+        "macro_f1": 0.9088,
+        "per_class": {
+          "World": {
+            "precision": 0.9204,
+            "recall": 0.9011,
+            "f1": 0.9106,
+            "support": 1900,
+            "tp": 1712,
+            "fp": 148,
+            "fn": 188
+          },
+          "Sports": {
+            "precision": 0.9527,
+            "recall": 0.9747,
+            "f1": 0.9636,
+            "support": 1900,
+            "tp": 1852,
+            "fp": 92,
+            "fn": 48
+          },
+          "Business": {
+            "precision": 0.8783,
+            "recall": 0.87,
+            "f1": 0.8741,
+            "support": 1900,
+            "tp": 1653,
+            "fp": 229,
+            "fn": 247
+          },
+          "Sci/Tech": {
+            "precision": 0.8835,
+            "recall": 0.89,
+            "f1": 0.8867,
+            "support": 1900,
+            "tp": 1691,
+            "fp": 223,
+            "fn": 209
+          }
+        },
+        "confusion_matrix": [
+          [
+            1712,
+            57,
+            85,
+            46
+          ],
+          [
+            25,
+            1852,
+            11,
+            12
+          ],
+          [
+            64,
+            18,
+            1653,
+            165
+          ],
+          [
+            59,
+            17,
+            133,
+            1691
+          ]
+        ]
+      },
+      "rag_engine": {
+        "total": 7600,
+        "correct": 6930,
+        "errors": 670,
+        "accuracy": 0.911842,
+        "accuracy_pct": 91.18,
+        "macro_precision": 0.9117,
+        "macro_recall": 0.9118,
+        "macro_f1": 0.9117,
+        "per_class": {
+          "World": {
+            "precision": 0.9239,
+            "recall": 0.9016,
+            "f1": 0.9126,
+            "support": 1900,
+            "tp": 1713,
+            "fp": 141,
+            "fn": 187
+          },
+          "Sports": {
+            "precision": 0.9542,
+            "recall": 0.9768,
+            "f1": 0.9654,
+            "support": 1900,
+            "tp": 1856,
+            "fp": 89,
+            "fn": 44
+          },
+          "Business": {
+            "precision": 0.8794,
+            "recall": 0.8789,
+            "f1": 0.8792,
+            "support": 1900,
+            "tp": 1670,
+            "fp": 229,
+            "fn": 230
+          },
+          "Sci/Tech": {
+            "precision": 0.8891,
+            "recall": 0.89,
+            "f1": 0.8895,
+            "support": 1900,
+            "tp": 1691,
+            "fp": 211,
+            "fn": 209
+          }
+        },
+        "confusion_matrix": [
+          [
+            1713,
+            57,
+            84,
+            46
+          ],
+          [
+            21,
+            1856,
+            12,
+            11
+          ],
+          [
+            60,
+            16,
+            1670,
+            154
+          ],
+          [
+            60,
+            16,
+            133,
+            1691
+          ]
+        ]
+      },
+      "prompt_avg_words": 426.7,
+      "prompt_avg_chars": 2436.1,
+      "prompt_est_tokens": 609
+    },
+    "7": {
+      "k": 7,
+      "pure_bm25": {
+        "total": 7600,
+        "correct": 6953,
+        "errors": 647,
+        "accuracy": 0.914868,
+        "accuracy_pct": 91.49,
+        "macro_precision": 0.9147,
+        "macro_recall": 0.9149,
+        "macro_f1": 0.9147,
+        "per_class": {
+          "World": {
+            "precision": 0.9276,
+            "recall": 0.9032,
+            "f1": 0.9152,
+            "support": 1900,
+            "tp": 1716,
+            "fp": 134,
+            "fn": 184
+          },
+          "Sports": {
+            "precision": 0.9553,
+            "recall": 0.9784,
+            "f1": 0.9667,
+            "support": 1900,
+            "tp": 1859,
+            "fp": 87,
+            "fn": 41
+          },
+          "Business": {
+            "precision": 0.8833,
+            "recall": 0.88,
+            "f1": 0.8816,
+            "support": 1900,
+            "tp": 1672,
+            "fp": 221,
+            "fn": 228
+          },
+          "Sci/Tech": {
+            "precision": 0.8927,
+            "recall": 0.8979,
+            "f1": 0.8953,
+            "support": 1900,
+            "tp": 1706,
+            "fp": 205,
+            "fn": 194
+          }
+        },
+        "confusion_matrix": [
+          [
+            1716,
+            58,
+            86,
+            40
+          ],
+          [
+            23,
+            1859,
+            8,
+            10
+          ],
+          [
+            57,
+            16,
+            1672,
+            155
+          ],
+          [
+            54,
+            13,
+            127,
+            1706
+          ]
+        ]
+      },
+      "rag_engine": {
+        "total": 7600,
+        "correct": 6958,
+        "errors": 642,
+        "accuracy": 0.915526,
+        "accuracy_pct": 91.55,
+        "macro_precision": 0.9154,
+        "macro_recall": 0.9155,
+        "macro_f1": 0.9154,
+        "per_class": {
+          "World": {
+            "precision": 0.9316,
+            "recall": 0.9026,
+            "f1": 0.9169,
+            "support": 1900,
+            "tp": 1715,
+            "fp": 126,
+            "fn": 185
+          },
+          "Sports": {
+            "precision": 0.9548,
+            "recall": 0.9795,
+            "f1": 0.967,
+            "support": 1900,
+            "tp": 1861,
+            "fp": 88,
+            "fn": 39
+          },
+          "Business": {
+            "precision": 0.881,
+            "recall": 0.8842,
+            "f1": 0.8826,
+            "support": 1900,
+            "tp": 1680,
+            "fp": 227,
+            "fn": 220
+          },
+          "Sci/Tech": {
+            "precision": 0.8944,
+            "recall": 0.8958,
+            "f1": 0.8951,
+            "support": 1900,
+            "tp": 1702,
+            "fp": 201,
+            "fn": 198
+          }
+        },
+        "confusion_matrix": [
+          [
+            1715,
+            59,
+            86,
+            40
+          ],
+          [
+            20,
+            1861,
+            9,
+            10
+          ],
+          [
+            53,
+            16,
+            1680,
+            151
+          ],
+          [
+            53,
+            13,
+            132,
+            1702
+          ]
+        ]
+      },
+      "prompt_avg_words": 537.9,
+      "prompt_avg_chars": 3091.3,
+      "prompt_est_tokens": 773
+    },
+    "10": {
+      "k": 10,
+      "pure_bm25": {
+        "total": 7600,
+        "correct": 6985,
+        "errors": 615,
+        "accuracy": 0.919079,
+        "accuracy_pct": 91.91,
+        "macro_precision": 0.919,
+        "macro_recall": 0.9191,
+        "macro_f1": 0.9189,
+        "per_class": {
+          "World": {
+            "precision": 0.9347,
+            "recall": 0.9047,
+            "f1": 0.9195,
+            "support": 1900,
+            "tp": 1719,
+            "fp": 120,
+            "fn": 181
+          },
+          "Sports": {
+            "precision": 0.9539,
+            "recall": 0.98,
+            "f1": 0.9668,
+            "support": 1900,
+            "tp": 1862,
+            "fp": 90,
+            "fn": 38
+          },
+          "Business": {
+            "precision": 0.8875,
+            "recall": 0.8926,
+            "f1": 0.8901,
+            "support": 1900,
+            "tp": 1696,
+            "fp": 215,
+            "fn": 204
+          },
+          "Sci/Tech": {
+            "precision": 0.8999,
+            "recall": 0.8989,
+            "f1": 0.8994,
+            "support": 1900,
+            "tp": 1708,
+            "fp": 190,
+            "fn": 192
+          }
+        },
+        "confusion_matrix": [
+          [
+            1719,
+            58,
+            82,
+            41
+          ],
+          [
+            22,
+            1862,
+            8,
+            8
+          ],
+          [
+            45,
+            18,
+            1696,
+            141
+          ],
+          [
+            53,
+            14,
+            125,
+            1708
+          ]
+        ]
+      },
+      "rag_engine": {
+        "total": 7600,
+        "correct": 6982,
+        "errors": 618,
+        "accuracy": 0.918684,
+        "accuracy_pct": 91.87,
+        "macro_precision": 0.9187,
+        "macro_recall": 0.9187,
+        "macro_f1": 0.9186,
+        "per_class": {
+          "World": {
+            "precision": 0.9368,
+            "recall": 0.9042,
+            "f1": 0.9202,
+            "support": 1900,
+            "tp": 1718,
+            "fp": 116,
+            "fn": 182
+          },
+          "Sports": {
+            "precision": 0.9554,
+            "recall": 0.9805,
+            "f1": 0.9678,
+            "support": 1900,
+            "tp": 1863,
+            "fp": 87,
+            "fn": 37
+          },
+          "Business": {
+            "precision": 0.8834,
+            "recall": 0.8932,
+            "f1": 0.8882,
+            "support": 1900,
+            "tp": 1697,
+            "fp": 224,
+            "fn": 203
+          },
+          "Sci/Tech": {
+            "precision": 0.8992,
+            "recall": 0.8968,
+            "f1": 0.898,
+            "support": 1900,
+            "tp": 1704,
+            "fp": 191,
+            "fn": 196
+          }
+        },
+        "confusion_matrix": [
+          [
+            1718,
+            57,
+            86,
+            39
+          ],
+          [
+            20,
+            1863,
+            9,
+            8
+          ],
+          [
+            43,
+            16,
+            1697,
+            144
+          ],
+          [
+            53,
+            14,
+            129,
+            1704
+          ]
+        ]
+      },
+      "prompt_avg_words": 705.3,
+      "prompt_avg_chars": 4080.2,
+      "prompt_est_tokens": 1020
+    }
+  },
+  "prompt_k0_baseline": {
+    "avg_words": 148.7,
+    "avg_chars": 796.3,
+    "est_tokens": 199
+  },
+  "error_analysis_7600": {
+    "nb": {
+      "biz_to_scitech": 197,
+      "scitech_to_biz": 133,
+      "pair_total": 330,
+      "total_errors": 742,
+      "pair_share_pct": 44.47
+    },
+    "pure_bm25_k5": {
+      "biz_to_scitech": 165,
+      "scitech_to_biz": 133,
+      "pair_total": 298,
+      "total_errors": 692,
+      "pair_share_pct": 43.06
+    },
+    "rag_engine_k5": {
+      "biz_to_scitech": 154,
+      "scitech_to_biz": 133,
+      "pair_total": 287,
+      "total_errors": 670,
+      "pair_share_pct": 42.84
+    },
+    "heuristic_dual_rule_triggers_by_truth": {
+      "Sci/Tech": 128,
+      "Business": 432,
+      "World": 35,
+      "Sports": 7
+    },
+    "heuristic_dual_rule_total_triggers": 602
+  },
+  "demos": [
+    {
+      "case_id": 1,
+      "title": "Apple Unveils New M4 Chip in Latest MacBook Pro Lineup, Stock Surges 3.5%",
+      "description": "Apple Inc. announced its next-generation M4 processor with enhanced neural engine capabilities, sending company shares higher on Wall Street.",
+      "ground_truth": "Business",
+      "nb_pred": "Sci/Tech",
+      "nb_probs": {
+        "World": 0.0,
+        "Sports": 0.0,
+        "Business": 0.0,
+        "Sci/Tech": 100.0
+      },
+      "pure_bm25_pred": "Sci/Tech",
+      "pure_bm25_probs": {
+        "World": 0.0,
+        "Sports": 0.0,
+        "Business": 33.0,
+        "Sci/Tech": 67.0
+      },
+      "rag_pred": "Business",
+      "rag_probs": {
+        "World": 1.8,
+        "Sports": 1.8,
+        "Business": 50.1,
+        "Sci/Tech": 46.4
+      },
+      "reasoning": "Mặc dù bản tin chứa các thuật ngữ phần cứng/công nghệ ('chip', 'processor', 'MacBook'), module Semantic Retrieval đã trích xuất các bài báo tương đồng về thị trường chứng khoán Wall Street, giúp LLM nhận diện trọng tâm bản tin là biến động cổ phiếu tài chính. Do đó gán đúng nhãn Business thay vì nhầm sang Sci/Tech.",
+      "retrieved_top5": [
+        {
+          "doc_id": 98906,
+          "score": 32.85,
+          "label_id": 4,
+          "label_name": "Sci/Tech",
+          "title": "Apple Up After Analysts Raise Target (Reuters)",
+          "description": "Reuters - Apple Computer Inc.  shares\\jumped as much as 16 percent on Monday, to their highest level\\in more than 4 years, after a Wall Street analyst nearly\\doubled his price target on the stock."
+        },
+        {
+          "doc_id": 15685,
+          "score": 31.98,
+          "label_id": 4,
+          "label_name": "Sci/Tech",
+          "title": "Apple Unveils New IMac at Paris Expo",
+          "description": "Apple Computer Inc. (AAPL) on Tuesday introduced its new iMac, the latest version of the consumer desktop computer that restored the company's fortunes as a force in personal computing."
+        },
+        {
+          "doc_id": 98806,
+          "score": 31.88,
+          "label_id": 3,
+          "label_name": "Business",
+          "title": "Apple Up After Analysts Raise Target",
+          "description": "Apple Computer Inc. (AAPL.O: Quote, Profile, Research) shares jumped as much as 16 percent on Monday, to their highest level in more than 4 years, after a Wall Street analyst nearly doubled his price target on the stock."
+        },
+        {
+          "doc_id": 99315,
+          "score": 31.22,
+          "label_id": 3,
+          "label_name": "Business",
+          "title": "Apple shares boom on iPod sales",
+          "description": "Apple Computer shares jumped to fresh four-year highs in the US overnight, as the popularity of its iPod digital music player spurred a Wall Street analyst to nearly double his price target on the stock."
+        },
+        {
+          "doc_id": 43968,
+          "score": 30.14,
+          "label_id": 4,
+          "label_name": "Sci/Tech",
+          "title": "Apple software to help garage bands jam",
+          "description": "Digital musicians will have a few new riffs for their virtual production boards, at least those using the latest Apple software. Apple Computer on Wednesday announced new versions of its pro and midrange digital "
+        }
+      ]
+    },
+    {
+      "case_id": 2,
+      "title": "Real Madrid Claims 15th Champions League Title After Late Victory in London",
+      "description": "Real Madrid defeated Borussia Dortmund at Wembley Stadium with second-half goals from Carvajal and Vinicius Junior.",
+      "ground_truth": "Sports",
+      "nb_pred": "Sports",
+      "nb_probs": {
+        "World": 0.0,
+        "Sports": 100.0,
+        "Business": 0.0,
+        "Sci/Tech": 0.0
+      },
+      "pure_bm25_pred": "Sports",
+      "pure_bm25_probs": {
+        "World": 0.0,
+        "Sports": 100.0,
+        "Business": 0.0,
+        "Sci/Tech": 0.0
+      },
+      "rag_pred": "Sports",
+      "rag_probs": {
+        "World": 1.4,
+        "Sports": 92.6,
+        "Business": 1.4,
+        "Sci/Tech": 4.7
+      },
+      "reasoning": "Nội dung bài viết chứa các thuật ngữ thể thao rõ ràng (đội bóng, giải đấu, tỷ số). Các bài báo mẫu trích xuất đều thuộc danh mục Sports, cung cấp bằng chứng ngữ cảnh tuyệt đối.",
+      "retrieved_top5": [
+        {
+          "doc_id": 110742,
+          "score": 50.63,
+          "label_id": 2,
+          "label_name": "Sports",
+          "title": "Real Madrid beat Roma",
+          "description": "Two second-half goals from Luis Figo made sure Real Madrid put a recent bad streak behind them and qualified for the UEFA Champions League #39;s last 16 knockout round."
+        },
+        {
+          "doc_id": 14311,
+          "score": 47.16,
+          "label_id": 2,
+          "label_name": "Sports",
+          "title": "Owen stars in Real Madrid debut",
+          "description": "Michael Owen made his debut for Real Madrid on Sunday, setting up a second-half goal by Ronaldo in a 1-0 victory at Mallorca in a Spanish league opener."
+        },
+        {
+          "doc_id": 14043,
+          "score": 46.46,
+          "label_id": 2,
+          "label_name": "Sports",
+          "title": "Michael Owen Stars in Real Madrid Debut (AP)",
+          "description": "AP - Michael Owen made his debut for Real Madrid on Sunday, setting up a second-half goal by Ronaldo in a 1-0 victory at Mallorca in a Spanish league opener."
+        },
+        {
+          "doc_id": 44585,
+          "score": 45.94,
+          "label_id": 2,
+          "label_name": "Sports",
+          "title": "Real Madrid celebrates comeback",
+          "description": "MADRID: It wasnt just the late September sun that the Spanish capital was basking in here on Wednesday, there was a warm glow as well from the way Real Madrid came back from two goals down to beat Roma 4-2 in Tuesdays Champions League group B match."
+        },
+        {
+          "doc_id": 62389,
+          "score": 45.36,
+          "label_id": 2,
+          "label_name": "Sports",
+          "title": "Real Madrid held to 1-1 draw by Betis in Spanish league",
+          "description": "Ronaldo scored a second-half equalizer Saturday to earn struggling Real Madrid a 1-1 draw against Real Betis in the seventh round of the Spanish league."
+        }
+      ]
+    },
+    {
+      "case_id": 3,
+      "title": "United Nations Summit Concludes Historic Agreement on Global Climate Finance",
+      "description": "World leaders gathered in Geneva agreed on a landmark multilateral fund to support developing nations combating rising sea levels.",
+      "ground_truth": "World",
+      "nb_pred": "World",
+      "nb_probs": {
+        "World": 100.0,
+        "Sports": 0.0,
+        "Business": 0.0,
+        "Sci/Tech": 0.0
+      },
+      "pure_bm25_pred": "World",
+      "pure_bm25_probs": {
+        "World": 54.2,
+        "Sports": 0.0,
+        "Business": 12.7,
+        "Sci/Tech": 33.0
+      },
+      "rag_pred": "World",
+      "rag_probs": {
+        "World": 58.5,
+        "Sports": 2.4,
+        "Business": 12.0,
+        "Sci/Tech": 27.2
+      },
+      "reasoning": "Bản tin đề cập đến các sự kiện chính trị bang giao quốc tế hoặc hiệp ước toàn cầu, được các bài báo tham chiếu củng cố vững chắc thuộc chuyên mục World.",
+      "retrieved_top5": [
+        {
+          "doc_id": 111586,
+          "score": 34.07,
+          "label_id": 4,
+          "label_name": "Sci/Tech",
+          "title": "OPEC Thwarts Climate Aid for Poor Nations - WWF (Reuters)",
+          "description": "Reuters - OPEC nations and Saudi\\Arabia in particular are standing in the way of getting\\financial help to developing countries to cope with global\\warming, the World Wide Fund for Nature (WWF) said on Thursday."
+        },
+        {
+          "doc_id": 118264,
+          "score": 32.67,
+          "label_id": 1,
+          "label_name": "World",
+          "title": "US and poor nations in climate change face-off",
+          "description": "The United States suggested last week that developing nations should provide regular updates on their greenhouse gas emissions to the United Nations, much as developed nations are required to."
+        },
+        {
+          "doc_id": 96990,
+          "score": 31.01,
+          "label_id": 1,
+          "label_name": "World",
+          "title": "Earthquake Hits Costa Rica During Summit (AP)",
+          "description": "AP - An earthquake shook people awake in the Costa Rican capital early Saturday, where leaders of 21 nations had gathered for a summit meeting."
+        },
+        {
+          "doc_id": 39292,
+          "score": 29.75,
+          "label_id": 1,
+          "label_name": "World",
+          "title": "Iraqi PM asks for support",
+          "description": "United Nations - Iraqi Prime Minister Iyad Allawi on Friday appealed to world leaders at the United Nations to put aside their differences over the war and help rebuild his shattered nation."
+        },
+        {
+          "doc_id": 47147,
+          "score": 29.39,
+          "label_id": 3,
+          "label_name": "Business",
+          "title": "Group of Seven Wants More Oil Output",
+          "description": " WASHINGTON (Reuters) - The world's top finance officials on  Friday asked oil-producing nations to step up output and agreed  it was crucial to work out exactly why prices have soared to  levels that threaten global growth."
+        }
+      ]
+    },
+    {
+      "case_id": 4,
+      "title": "NASA James Webb Space Telescope Identifies Oldest Known Galaxy in Deep Space",
+      "description": "Astronomers using the James Webb Space Telescope discovered a candidate galaxy existing just 290 million years after the Big Bang.",
+      "ground_truth": "Sci/Tech",
+      "nb_pred": "Sci/Tech",
+      "nb_probs": {
+        "World": 0.0,
+        "Sports": 0.0,
+        "Business": 0.0,
+        "Sci/Tech": 100.0
+      },
+      "pure_bm25_pred": "Sci/Tech",
+      "pure_bm25_probs": {
+        "World": 0.0,
+        "Sports": 0.0,
+        "Business": 0.0,
+        "Sci/Tech": 100.0
+      },
+      "rag_pred": "Sci/Tech",
+      "rag_probs": {
+        "World": 1.6,
+        "Sports": 1.6,
+        "Business": 1.6,
+        "Sci/Tech": 95.2
+      },
+      "reasoning": "Bản tin tập trung thuần túy vào các phát minh khoa học, công nghệ mới hoặc khám phá thiên văn, hoàn toàn phù hợp với chuyên mục Sci/Tech.",
+      "retrieved_top5": [
+        {
+          "doc_id": 10187,
+          "score": 58.1,
+          "label_id": 4,
+          "label_name": "Sci/Tech",
+          "title": "Hubble spots 'youngest galaxy'",
+          "description": "The Hubble Space Telescope has spotted what may be the youngest galaxy ever seen in the Universe."
+        },
+        {
+          "doc_id": 848,
+          "score": 56.06,
+          "label_id": 4,
+          "label_name": "Sci/Tech",
+          "title": "Forming galaxy cluster captured",
+          "description": "The Chandra telescope has seen huge gas clouds in space in the act of merging to form a massive galaxy cluster."
+        },
+        {
+          "doc_id": 18275,
+          "score": 50.0,
+          "label_id": 4,
+          "label_name": "Sci/Tech",
+          "title": "Space telescope spots new supernova",
+          "description": "The latest image from NASA #39;s Hubble Space Telescope highlights a stellar blast that was first discovered by an amateur astronomer a little more than a month ago."
+        },
+        {
+          "doc_id": 17295,
+          "score": 49.51,
+          "label_id": 4,
+          "label_name": "Sci/Tech",
+          "title": "Hubble Space Telescope Spies a Bright Supernova",
+          "description": "Hubble Space Telescope -- The explosion of a massive star blazes with the light of 200 million Suns in this NASA Hubble Space Telescope image. The arrow at top right points to the stellar blast, called a supernova..."
+        },
+        {
+          "doc_id": 51105,
+          "score": 46.76,
+          "label_id": 4,
+          "label_name": "Sci/Tech",
+          "title": "NASA Studies Space Railway to Explore Origins of Planets, Stars, and Galaxies",
+          "description": "A NASA-led team is studying the construction of a railway in space for a pair of telescopes that will provide views of planet, star, and galaxy formation in unprecedented detail. The proposed Space Infrared Interferometric Telescope (SPIRIT) mission will also examine the atmospheric chemistry of giant planets around other stars."
+        }
+      ]
+    }
+  ]
+}
